@@ -85,11 +85,11 @@ An expected-goals model trained on StatsBomb 360 tracking data, served as an int
 </td>
 <td width="50%" valign="top">
 
-**[SaveBites](https://github.com/Devansh-Ojha/SaveBites)**
+**[Wordle](https://github.com/arnavmahadev/Wordle)** · [demo ↗](https://arnavmahadev.github.io/Wordle/)
 
-A full-stack food-waste app: scan a grocery receipt, an OCR pipeline pulls out the items, your pantry updates itself, and you get recipe ideas.
+A browser-based Wordle game with game-state management, guess validation and real-time feedback on every guess. Three game modes, presented to 30+ peers.
 
-<sub>React · Node.js · Express · MongoDB</sub>
+<sub>JavaScript · HTML · CSS</sub>
 
 </td>
 </tr>
