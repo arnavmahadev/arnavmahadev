@@ -1,67 +1,111 @@
 <p align="center">
-  <a href="https://github.com/arnavmahadev">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=003e94&fontSize=54&height=90&width=506&text=Arnav%20Mahadev" alt="Arnav Mahadev" />
+  <a href="https://arnavmaha.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+      <img alt="Arnav Mahadev, EECS @ UC Berkeley" src="assets/banner-light.svg" width="100%">
+    </picture>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=e3b341&center=true&vCenter=true&width=360&height=44&lines=software%20engineer" alt="Typing headlines" />
+  <a href="https://arnavmaha.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-website-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/button-website-light.svg"><img alt="Website" src="assets/button-website-light.svg" height="40"></picture></a>
+  <a href="https://www.linkedin.com/in/arnavmahadev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/button-linkedin-light.svg"><img alt="LinkedIn" src="assets/button-linkedin-light.svg" height="40"></picture></a>
+  <a href="mailto:arnavrmahadev@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/button-email-light.svg"><img alt="Email" src="assets/button-email-light.svg" height="40"></picture></a>
+  <a href="https://arnavmaha.dev/resume/Arnav%20Mahadev%20Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-resume-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/button-resume-light.svg"><img alt="Résumé" src="assets/button-resume-light.svg" height="40"></picture></a>
 </p>
 
-### 🚀 About Me
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/heading-about-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/heading-about-light.svg">
+    <img alt="About" src="assets/heading-about-light.svg" width="100%">
+  </picture>
+</h3>
 
-I’m a junior at UC Berkeley majoring in Electrical Engineering and Computer Sciences, with interests in software engineering, systems design, and full-stack development.
+I'm studying Electrical Engineering & Computer Sciences at UC Berkeley, and I'm most interested in software engineering and backend systems. I like building things that are technically sound but also helpful for people; most of my projects mix full-stack development, data, and clean system design.
 
-### 🛠️ Tech Stack
+Away from the keyboard I'm usually playing pickup soccer (Barça fan since I was 4, for better or worse), lifting, gaming with the same friends, or planning the next trip. The last big one was summiting Kilimanjaro.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
-  <img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white" alt="Slack" />
-</p>
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/heading-experience-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/heading-experience-light.svg">
+    <img alt="Experience" src="assets/heading-experience-light.svg" width="100%">
+  </picture>
+</h3>
 
-### 🔗 Connect With Me
+| When | Where | What |
+| :-- | :-- | :-- |
+| Summer&nbsp;2027 | **Wealthfront** | Software engineering intern (incoming) |
+| Now | **LG NOVA** | Software engineering intern: Flask/PostgreSQL backend, React/TypeScript frontend |
+| Now | **iPick.ai** | ML engineering intern: LLM portfolio optimizer, reinforcement-learning trading agents |
+| Summer&nbsp;2026 | **Maadhev** | Software engineering intern: ACH payments on Stripe, wired into a Shopify store |
+| Spring&nbsp;2026 | **iPick.ai** | Software engineering intern: supplier and subsidiary graph across 5,000+ public companies |
+| Summer&nbsp;2025 | **Claythis** | Software engineering intern: Unity game showcasing AI-generated 3D models |
 
-<p align="left">
-  <a href="https://linkedin.com/in/www.linkedin.com/in/arnavmahadev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://arnavmaha.dev/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:arnavrmahadev@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/heading-projects-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/heading-projects-light.svg">
+    <img alt="Projects" src="assets/heading-projects-light.svg" width="100%">
+  </picture>
+</h3>
 
-### 📊 GitHub Stats
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=arnavmahadev&layout=compact&theme=tokyonight&title_color=003e94&icon_color=003e94&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
-</p>
+**[Falsetto](https://github.com/arnavmahadev/Falsetto)** · [demo ↗](https://arnavmahadev.github.io/Falsetto/)
 
-### 📈 Contribution Graph
+Detecting AI-generated music through musical structure. A two-stage detector that classifies a full track by how its segments relate to one another over time.
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arnavmahadev&bg_color=00000000&color=003e94&line=003e94&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
+<sub>PyTorch · Hugging Face Transformers · librosa</sub>
 
----
-<p align="center"><i>⭐️ From <a href="https://github.com/arnavmahadev">arnavmahadev</a></i></p>
+</td>
+<td width="50%" valign="top">
+
+**[DEFCON](https://github.com/arnavmahadev/DEFCON)** · [demo ↗](https://arnavmahadev.github.io/DEFCON/)
+
+Valuing individual defending in soccer with graph neural networks. Estimates possession value from tracking data, then credits the defenders who prevented danger, not just the ones who made the tackle.
+
+<sub>PyTorch Geometric · scikit-learn · XGBoost · NumPy</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[SoccerBoard](https://github.com/arnavmahadev/SoccerBoard)** · [demo ↗](https://arnavmahadev-soccerboard.hf.space/)
+
+An expected-goals model trained on StatsBomb 360 tracking data, served as an interactive draggable-pitch web app on Hugging Face Spaces.
+
+<sub>FastAPI · XGBoost · PyTorch · Docker</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[SaveBites](https://github.com/Devansh-Ojha/SaveBites)**
+
+A full-stack food-waste app: scan a grocery receipt, an OCR pipeline pulls out the items, your pantry updates itself, and you get recipe ideas.
+
+<sub>React · Node.js · Express · MongoDB</sub>
+
+</td>
+</tr>
+</table>
+
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/heading-toolkit-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/heading-toolkit-light.svg">
+    <img alt="Toolkit" src="assets/heading-toolkit-light.svg" width="100%">
+  </picture>
+</h3>
+
+```text
+languages   Python · Java · TypeScript · JavaScript · C++ · SQL
+web         React · Next.js · Node.js · Express · Flask · FastAPI · HTML/CSS
+ml / data   PyTorch · scikit-learn · XGBoost · Hugging Face · NumPy · pandas · D3.js
+infra       PostgreSQL · MongoDB · Docker · AWS · Vercel · Git · Postman
+```
